@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<index>
+	<info>
+		<name>The Book of Fantasia Campaign Guide 2014</name>
+		<description>The content from RJBPrime's Home game.</description>
+		<author url="https://github.com/rjbprime/borealis-elements">RJBPrimal - Aurora Elements</author>
+		<update version="0.0.3">
+			<file name="BOF24.index" url="https://raw.githubusercontent.com/rjbprime/borealis-elements/master/BOF24.index" />
+		</update>
+	</info>
+	<files>
+		<!-- Source File -->
+		<file name="source-bof-2024.xml" url="https://raw.githubusercontent.com/rjbprime/borealis-elements/master/bof-2024/source-bof-2024.xml" />
+		<!-- 2024 Content Changes -->
+		<file name="monk-way-of-swordsage-bof-2024.xml" url="https://raw.githubusercontent.com/rjbprime/borealis-elements/master/bof-2024/monk-way-of-swordsage-bof-2024.xml" />
+		<file name="other-changes-bof-2024.xml" url="https://raw.githubusercontent.com/rjbprime/borealis-elements/master/bof-2024/other-changes-bof-2024.xml" />
+	</files>
+</index>

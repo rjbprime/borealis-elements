@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<elements>
+	<info>
+		<name>Options</name>
+		<description>Options from The Book of Fantasia Campaign Guide</description>
+		<author url="https://github.com/rjbprime/aurora-elements">RJBPrimal - Aurora Elements</author>
+		<update version="0.0.5">
+			<file name="bof-options.xml" url="https://raw.githack.com/rjbprime/aurora-elements/main/options/bof-options.xml" />
+		</update>
+	</info>
+
+	<element name="Customized Ability Score Increases" type="Option" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI">
+		<description>
+			<p>The Ability Score Increase trait in a race reflects an archetypal bit of excellence in the adventurers of this kind in D&amp;D’s past. For example, if you’re a dwarf, your Constitution increases by 2, because dwarf heroes in D&amp;D are often exceptionally tough. This increase doesn’t apply to every dwarf, just to dwarf adventurers, and it exists to reinforce an archetype. That reinforcement is appropriate if you want to lean into the archetype, but it’s unhelpful if your character doesn’t conform to the archetype.</p>
+			<p class="indent">If you’d like your character to follow their own path, you may ignore your Ability Score Increase trait and assign ability score increases tailored to your character. Here’s how to do it: take any ability score increase you gain in your race or subrace and apply it to an ability score of your choice. If you gain more than one increase, you can’t apply those increases to the same ability score, and you can’t increase a score above 20.</p>
+			<p class="indent">For example, if the Ability Score Increase trait of your race or subrace increases your Constitution by 2 and your Wisdom by 1, you could instead increase your Intelligence by 2 and your Charisma by 1.</p>
+		</description>
+		<setters>
+			<set name="short">If you’d like your character to follow their own path, you may ignore your Ability Score Increase trait and assign ability score increases tailored to your character.</set>
+		</setters>
+	</element>
+
+	<element name="House Tharashk Heir (Book of Fantasia)" type="Background" source="The Book of Fantasia Campaign Guide 2014 / 2024" id="ID_BOF1424_BACKGROUND_HOUSE_THARASHK_HEIR">
+		<requirements>!ID_5ET_EFA_BACKGROUND_HOUSE_THARASHK_HEIR</requirements>
+		<description>
+			<ul class="unstyled" style="text-indent:-1em; margin-left:1em; margin-bottom:5px">
+				<li><strong>Ability Scores:</strong> Constitution, Intelligence, Wisdom</li>
+				<li><strong>Feat:</strong> Mark of Finding</li>
+				<li><strong>Skill Proficiencies:</strong> Perception and Survival</li>
+				<li><strong>Tool Proficiency:</strong><i> Choose one kind of Gaming Set</i></li>
+				<li><strong>Equipment:</strong><i> Choose A or B:</i> (A) Gaming Set (same as above), Climber’s Kit, Fine Clothes, Hunting Trap, Manacles, 2 GP; or (B) 50 GP</li>
+			</ul>
+			<p>Heirs of other houses lead lives of luxury, but in House Tharashk you learned self-reliance from an early age. What your young house lacks in resources, it makes up for in spirit and determination. Tharashk has a destiny to fulfill, and you have a part in it. Whether in combat or in social interaction, you have learned to play the role of the hunter: study your enemies, exploit their weaknesses, and do whatever it takes to achieve victory.</p>
+		</description>
+		<setters>
+			<set name="short">Any 3 Abilities, Mark of Finding Feat, Perception and Survival Skills, One Kind of Gaming Set</set>
+		</setters>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Combination" supports="ID_INTERNAL_CUSTOM_ASI_OPTION_PLUS_2_PLUS_1|ID_INTERNAL_CUSTOM_ASI_OPTION_PLUS_1_PLUS_1_PLUS_1" />
+			<grant type="Feat" id="ID_5ET_EFA_FEAT_MARK_OF_FINDING" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERCEPTION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SURVIVAL" />
+			<select type="Proficiency" name="Gaming Set Proficiency (House Tharashk Heir)" supports="Gaming Set" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+		</rules>
+	</element>
+
+	<element name="House Tharashk Heir" type="Background" source="Eberron: Forge of the Artificer" id="ID_5ET_EFA_BACKGROUND_HOUSE_THARASHK_HEIR">
+		<requirements>!ID_BOF1424_BACKGROUND_HOUSE_THARASHK_HEIR</requirements>
+		<description>
+			<ul class="unstyled" style="text-indent:-1em; margin-left:1em; margin-bottom:5px">
+				<li><strong>Ability Scores:</strong> Constitution, Intelligence, Wisdom</li>
+				<li><strong>Feat:</strong> Mark of Finding</li>
+				<li><strong>Skill Proficiencies:</strong> Perception and Survival</li>
+				<li><strong>Tool Proficiency:</strong><i> Choose one kind of Gaming Set</i></li>
+				<li><strong>Equipment:</strong><i> Choose A or B:</i> (A) Gaming Set (same as above), Climber’s Kit, Fine Clothes, Hunting Trap, Manacles, 2 GP; or (B) 50 GP</li>
+			</ul>
+			<p>Heirs of other houses lead lives of luxury, but in House Tharashk you learned self-reliance from an early age. What your young house lacks in resources, it makes up for in spirit and determination. Tharashk has a destiny to fulfill, and you have a part in it. Whether in combat or in social interaction, you have learned to play the role of the hunter: study your enemies, exploit their weaknesses, and do whatever it takes to achieve victory.</p>
+		</description>
+		<setters>
+			<set name="short">Constitution, Intelligence, Wisdom, Mark of Finding Feat, Perception and Survival Skills, One Kind of Gaming Set</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_CON_INT_WIS" />
+			<grant type="Feat" id="ID_5ET_EFA_FEAT_MARK_OF_FINDING" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERCEPTION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SURVIVAL" />
+			<select type="Proficiency" name="Gaming Set Proficiency (House Tharashk Heir)" supports="Gaming Set" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+		</rules>
+	</element>
+
+</elements>
